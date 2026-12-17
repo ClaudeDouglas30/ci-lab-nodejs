@@ -22,10 +22,10 @@ jobs:
       - name: Installer les dépendances
         run: npm install
 
-      # - name: Exécuter les tests
-      #   run: npm test
+      - name: Exécuter les tests
+        run: npm test
       
-      - name: Exécuter les tests avec rapport
-        run: |
-          npm test -- --reporter=verbose
-          echo "Tests exécutés avec succès"
+      # - name: Exécuter les tests avec rapport
+      #   run: |
+      #     npm test -- --reporter=verbose
+      #     echo "Tests exécutés avec succès"
