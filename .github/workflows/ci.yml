@@ -15,4 +15,4 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Afficher un message
-        run: echo "Bonjour depuis GitHub Actions !"
+        run: echo "Pipeline Declenché !"
